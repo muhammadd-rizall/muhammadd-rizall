@@ -39,7 +39,7 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhammadd-rizall)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/muhammadrizal17)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com)
 [![GitHub](https://img.shields.io/badge/GITHUB-00FF41?style=for-the-badge&logo=github&logoColor=black)](https://github.com/muhammadd-rizall)
 [![Profile Views](https://komarev.com/ghpvc/?username=muhammadd-rizall&style=for-the-badge&color=00ff41&label=VISITORS)](https://github.com/muhammadd-rizall)
